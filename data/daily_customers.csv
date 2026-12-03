@@ -1,0 +1,6 @@
+customer_id,customer_name,country,signup_date,segment,email
+1,Avery Atlas,United States,2023-01-01,Enterprise,customer001@example.test
+2,Blake Atlas,Canada,2023-02-08,Enterprise,customer002@example.test
+3,Casey Atlas,United Kingdom,2023-03-15,Consumer,customer003@example.test
+12,Avery Beacon,Canada,2023-12-24,Public Sector,
+101,Alex Morgan,Australia,2025-04-01,Enterprise,customer101@example.test

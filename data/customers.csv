@@ -1,0 +1,101 @@
+customer_id,customer_name,country,signup_date,segment,email
+1,Avery Atlas,United States,2023-01-01,Enterprise,customer001@example.test
+2,Blake Atlas,Canada,2023-02-08,Small Business,customer002@example.test
+3,Casey Atlas,United Kingdom,2023-03-15,Consumer,customer003@example.test
+4,Devon Atlas,France,2023-04-22,Public Sector,customer004@example.test
+5,Emery Atlas,Spain,2023-05-02,Enterprise,customer005@example.test
+6,Finley Atlas,Germany,2023-06-09,Small Business,customer006@example.test
+7,Gray Atlas,Mexico,2023-07-16,Consumer,customer007@example.test
+8,Harper Atlas,Brazil,2023-08-23,Public Sector,customer008@example.test
+9,Indigo Atlas,Australia,2023-09-03,Enterprise,customer009@example.test
+10,Jordan Atlas,Japan,2023-10-10,Small Business,customer010@example.test
+11,Kai Atlas,United States,2023-11-17,Consumer,customer011@example.test
+12,Avery Beacon,Canada,2023-12-24,Public Sector,
+13,Blake Beacon,United Kingdom,2023-01-04,Enterprise,customer013@example.test
+14,Casey Beacon,France,2023-02-11,Small Business,customer014@example.test
+15,Devon Beacon,Spain,2023-03-18,Consumer,customer015@example.test
+16,Emery Beacon,Germany,2023-04-25,Public Sector,customer016@example.test
+17,Finley Beacon,united states,2023-05-05,Enterprise,customer017@example.test
+18,Gray Beacon,Brazil,2023-06-12,Small Business,customer018@example.test
+19,Harper Beacon,Australia,2023-07-19,Consumer,customer019@example.test
+20,Indigo Beacon,Japan,2023-08-26,Public Sector,customer020@example.test
+21,Jordan Beacon,United States,2023-09-06,Enterprise,customer021@example.test
+22,Kai Beacon,Canada,2023-10-13,Small Business,customer022@example.test
+23,Avery Cedar,United Kingdom,2023-11-20,Consumer,customer023@example.test
+24,Blake Cedar,France,2023-12-27,Public Sector,customer024@example.test
+25,Casey Cedar,Spain,2023-01-07,Enterprise,customer025@example.test
+26,Devon Cedar,Germany,2023-02-14,Small Business,customer026@example.test
+27,Emery Cedar,Mexico,2023-03-21,Consumer,customer027@example.test
+28,Finley Cedar,Brazil,2023-04-01,Public Sector,customer028@example.test
+29,Gray Cedar,Australia,2023-05-08,Enterprise,customer029@example.test
+30,Harper Cedar,Japan,2023-06-15,Small Business,customer030@example.test
+31,Indigo Cedar,United States,2023-07-22,Consumer,customer031@example.test
+32,Jordan Cedar,Canada,2023-08-02,Public Sector,customer032@example.test
+33,Kai Cedar,United Kingdom,2023-09-09,Enterprise,customer033@example.test
+34,Avery Dover,France,2023-10-16,Small Business,customer034@example.test
+35,Blake Dover,Spain,2023-11-23,Consumer,customer035@example.test
+36,Casey Dover,Germany,2023-12-03,Public Sector,customer036@example.test
+37,Devon Dover,Mexico,2023-01-10,Enterprise,customer037@example.test
+38,Emery Dover,Brazil,2023-02-17,Small Business,customer038@example.test
+39,Finley Dover,Australia,2023-03-24,Consumer,customer039@example.test
+40,Gray Dover,Japan,2023-04-04,Public Sector,customer040@example.test
+41,Harper Dover,United States,2023-05-11,Enterprise,customer041@example.test
+42,Indigo Dover,Canada,2023-06-18,Small Business,customer042@example.test
+43,Jordan Dover,United Kingdom,2023-07-25,Consumer,customer043@example.test
+44,Kai Dover,CANADA,2023-08-05,Public Sector,customer044@example.test
+45,Avery Elm,Spain,2023-09-12,Enterprise,customer045@example.test
+46,Blake Elm,Germany,2023-10-19,Small Business,customer046@example.test
+47,Casey Elm,Mexico,2023-11-26,Consumer,customer047@example.test
+48,Devon Elm,Brazil,2023-12-06,Public Sector,
+49,Emery Elm,Australia,2024-01-13,Enterprise,customer049@example.test
+50,Finley Elm,Japan,2024-02-20,Small Business,customer050@example.test
+51,Gray Elm,United States,2024-03-27,Consumer,customer051@example.test
+52,Harper Elm,Canada,2024-04-07,Public Sector,customer052@example.test
+53,Indigo Elm,United Kingdom,2024-05-14,Enterprise,customer053@example.test
+54,Jordan Elm,France,2024-06-21,Small Business,customer054@example.test
+55,Kai Elm,Spain,2024-07-01,Consumer,customer055@example.test
+56,Avery Frost,Germany,2024-08-08,Public Sector,customer056@example.test
+57,Blake Frost,Mexico,2024-09-15,Enterprise,customer057@example.test
+58,Casey Frost,Brazil,2024-10-22,Small Business,customer058@example.test
+59,Devon Frost,Australia,2024-11-02,Consumer,customer059@example.test
+60,Emery Frost,Japan,2024-12-09,Public Sector,customer060@example.test
+61,Finley Frost,United States,2024-01-16,Enterprise,customer061@example.test
+62,Gray Frost,Canada,2024-02-23,Small Business,customer062@example.test
+63,Harper Frost,United Kingdom,2024-03-03,Consumer,customer063@example.test
+64,Indigo Frost,France,2024-04-10,Public Sector,customer064@example.test
+65,Jordan Frost,Spain,2024-05-17,Enterprise,customer065@example.test
+66,Kai Frost,Germany,2024-06-24,Small Business,customer066@example.test
+67,Avery Grove,Mexico,2024-07-04,Consumer,customer067@example.test
+68,Blake Grove,Brazil,2024-08-11,Public Sector,customer068@example.test
+69,Casey Grove,Australia,2024-09-18,Enterprise,customer069@example.test
+70,Devon Grove,Japan,2024-10-25,Small Business,customer070@example.test
+71,Emery Grove,United States,2024-11-05,Consumer,customer071@example.test
+72,Finley Grove,Canada,2024-12-12,Public Sector,customer072@example.test
+73,Gray Grove,spain,2024-01-19,Enterprise,customer073@example.test
+74,Harper Grove,France,2024-02-26,Small Business,customer074@example.test
+75,Indigo Grove,Spain,2024-03-06,Consumer,customer075@example.test
+76,Jordan Grove,Germany,2024-04-13,Public Sector,customer076@example.test
+77,Kai Grove,Mexico,2024-05-20,Enterprise,customer077@example.test
+78,Avery Harbor,Brazil,2024-06-27,Small Business,customer078@example.test
+79,Blake Harbor,Australia,2024-07-07,Consumer,customer079@example.test
+80,Casey Harbor,Japan,2024-08-14,Public Sector,customer080@example.test
+81,Devon Harbor,United States,2024-09-21,Enterprise,customer081@example.test
+82,Emery Harbor,Canada,2024-10-01,Small Business,customer082@example.test
+83,Finley Harbor,United Kingdom,2024-11-08,Consumer,customer083@example.test
+84,Gray Harbor,France,2024-12-15,Public Sector,customer084@example.test
+85,Harper Harbor,Spain,2024-01-22,Enterprise,customer085@example.test
+86,Indigo Harbor,Germany,2024-02-02,Small Business,customer086@example.test
+87,Jordan Harbor,Mexico,2024-03-09,Consumer,
+88,Kai Harbor,Brazil,2024-04-16,Public Sector,customer088@example.test
+89,Avery Ivory,Australia,2024-05-23,Enterprise,customer089@example.test
+90,Blake Ivory,Japan,2024-06-03,Small Business,customer090@example.test
+91,Casey Ivory,United States,2024-07-10,Consumer,customer091@example.test
+92,Devon Ivory,Canada,2024-08-17,Public Sector,customer092@example.test
+93,Emery Ivory,United Kingdom,2024-09-24,Enterprise,customer093@example.test
+94,Finley Ivory,France,2024-10-04,Small Business,customer094@example.test
+95,Gray Ivory,Spain,2024-11-11,Consumer,customer095@example.test
+96,Harper Ivory,Germany,2024-12-18,Public Sector,customer096@example.test
+97,Indigo Ivory,Mexico,2025-01-25,Enterprise,customer097@example.test
+98,Jordan Ivory,Brazil,2025-02-05,Small Business,customer098@example.test
+99,Kai Ivory,Australia,2025-03-12,Consumer,customer099@example.test
+25,Casey Cedar,Spain,2023-01-07,Enterprise,customer025@example.test
